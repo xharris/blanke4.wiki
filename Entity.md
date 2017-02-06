@@ -75,7 +75,7 @@ postDraw - called after...
 ```lua
     addAnimation(index_name, sprite_name, frames, durations, onLoop)
 ```
-addAnimation - adds an animation the built-in animation array (_sprites) using the [anim8](https://github.com/kikito/anim8)
+addAnimation - adds an animation to the built-in animation array (_sprites) using the [anim8](https://github.com/kikito/anim8)
  library.
 > **index_name** - the name of the animation when it is stored in the array
 > **sprite_name** - the name of the sprite to use (can be created in sidebar)
