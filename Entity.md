@@ -1,3 +1,10 @@
+A helper class for Entity object. 
+
+To create an Entity without including the helper class remove the following line from the code:
+```lua
+MyEntity:include(_Entity)
+```
+
 # Properties
 ```lua
     sprite = nil
