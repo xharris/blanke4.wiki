@@ -1,3 +1,8 @@
+## Included Libraries
+Several libraries are included in the main.lua of every project to aid development. 
++ [HUMP](https://love2d.org/wiki/HUMP) - Gamedev-Powertools: Gamestates, timed function calls, tweening, vectors, object orientation, cameras and signals.
++ [anim8](https://love2d.org/wiki/anim8) - Animation Library for LÖVE.
+
 ## Assets
 Every project has an assets folder which stores images, sounds, and any nonsense that is added to the project. Whenever a build is created this folder is simply copied to the build directory. To access resources, you must be sure to import them first using the following line:
 ```lua
