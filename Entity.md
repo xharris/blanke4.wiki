@@ -83,6 +83,12 @@ addAnimation - adds an animation to the built-in animation array (_sprites) usin
 
 > **frames, durations, onLoop** - arguments for newAnimation from anim8
 
+Example:
+```lua
+    self:addAnimation('walk', 'spritesheet0', {'1-2', 1}, 0.4)
+    self.sprite_index = "walk"
+```
+The above code adds an animation named **"walk"** using a sprite added to the library that has the name **spritesheet0**. The animation uses the first two columns and the first row of the animation. Then it is given a speed of 0.4. In order to actually show the sprite, **sprite_index** is set to **"walk"**.
 
 ## Movement
 ```lua
