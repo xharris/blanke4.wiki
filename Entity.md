@@ -78,7 +78,9 @@ postDraw - called after...
 addAnimation - adds an animation to the built-in animation array (_sprites) using the [anim8](https://github.com/kikito/anim8)
  library.
 > **index_name** - the name of the animation when it is stored in the array
+
 > **sprite_name** - the name of the sprite to use (can be created in sidebar)
+
 > **frames, durations, onLoop** - arguments for newAnimation from anim8
 
 
