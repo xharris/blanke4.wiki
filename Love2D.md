@@ -1,10 +1,11 @@
 ## Assets
-Every project has an assets folder which stores images, sounds, and any nonsense that is added to the project. Whenever a build is created this folder is simply copied to the build directory. To access resources, you must be sure to import them first using the following line 
+Every project has an assets folder which stores images, sounds, and any nonsense that is added to the project. Whenever a build is created this folder is simply copied to the build directory. To access resources, you must be sure to import them first using the following line:
 ```lua
 local assets = require "assets"
 ```
-For example, if you import an **image** and name it **"img_ronald"**, you can get the image using:
+Here is an example of accessing library resources. If you imported an **image** in the IDE and named it **"img_ronald"**, you can get the image using:
 ```lua
+local assets = require "assets"
 local my_image = assets:img_ronald()
 ```
 _assets:img_ronald()_ will call love.graphics.newImage() and return an Image.
