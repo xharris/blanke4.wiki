@@ -92,8 +92,8 @@ The above code adds an animation named **"walk"** using a sprite added to the li
 
 ## Movement
 ```lua
-    distance(other)
-    move_towards_point(x, y, speed)
+    Number distance(other)
+    void move_towards_point(x, y, speed)
 ```
 distance(other) - returns the distance between self and **other (Entity)** by their x/y values
 
