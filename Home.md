@@ -9,3 +9,6 @@ Welcome to the blanke4 wiki! This is a work in progress.
         + [Accessing Assets](https://github.com/xharris/blanke4/wiki/Love2D#assets)
         + Code Examples
             + [Platformer](https://github.com/xharris/blanke4/wiki/Love2D#platformer)
++ IDE
+    + API
+        + [LESS classes](https://github.com/xharris/blanke4/wiki/IDE-api#less)
