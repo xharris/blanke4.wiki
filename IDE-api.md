@@ -1,5 +1,12 @@
 # LESS
-BlankE uses [LESS](http://lesscss.org/) for styling. Here are some UI classes I made:
+BlankE uses [LESS](http://lesscss.org/) for styling. 
+
+To use these classes in a less file add the following to the top of the file:
+```less
+@import "imports";
+```
+
+Here are some UI classes I made:
 
 ### Window, Selection
 ```less
@@ -47,4 +54,29 @@ Example .ui-checkbox
 ### ???
 ```less
 .ui-text // don't remember what this is for. might be input
+```
+
+# API
+"classes" used to interact with the IDE.
+
+## b_library
+properties
+```javascript
+    objects // contains all items currently in the library
+        entity
+```
+methods
+```javascript
+    void setBackColor(color)
+    void reset()
+    String addConstant(name)
+    void removeCnstant
+    Object add(type)
+    void delete(uuid)
+    Object getByUUID(type, uuid)
+    String getTypeByUUID(uuid)
+    void resetHTML(uuid)
+    String rename(uuid, new_name)
+    void addFolder(sel_location)
+    ...
 ```
