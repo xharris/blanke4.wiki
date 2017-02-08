@@ -56,7 +56,7 @@ Example .ui-checkbox
 .ui-text // don't remember what this is for. might be input
 ```
 
-# API
+# Javascript API
 "classes" used to interact with the IDE.
 
 ## b_library
