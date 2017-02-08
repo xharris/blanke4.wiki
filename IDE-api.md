@@ -62,8 +62,11 @@ Example .ui-checkbox
 ## b_library
 properties
 ```javascript
-    objects // contains all items currently in the library
-        entity
+    objects // contains all items currently in the library, below are the object types
+        entity {name, code_path}
+        image {name, path}
+        spritesheet {name, img_source, parameters}
+            parameters {frameWidth, frameHeight, frameMax, margin, spacing, speed}
 ```
 methods
 ```javascript
