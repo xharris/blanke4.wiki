@@ -17,7 +17,7 @@ _assets:img_ronald()_ will call love.graphics.newImage() and return an Image.
 
 If you want to use **extra libraries** and want it to be packaged along with the game when it is built, just put it in this folder.
 
-## Platformer
+## Platformer (outdated, will update soon&trade;)
 HC = hardoncollider
 
 Player
