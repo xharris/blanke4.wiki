@@ -12,6 +12,6 @@ Welcome to the blanke4 wiki! This is a work in progress.
         + [Accessing Assets](https://github.com/xharris/blanke4/wiki/Love2D#assets)
         + Code Examples
             + [Platformer](https://github.com/xharris/blanke4/wiki/Love2D#platformer)
-+ Module - things that can be added to the library
++ Module
     + [What is it?](https://github.com/xharris/blanke4/wiki/Module#what-is-a-module)
     + [Creating a module](https://github.com/xharris/blanke4/wiki/Module#creating-a-new-module)
