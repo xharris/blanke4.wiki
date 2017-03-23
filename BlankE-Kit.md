@@ -42,7 +42,7 @@ This creates an input form.
 
 **onChange** function called whenever a value in the form changes. Gives the following parameters:
 * **type** type of input that was changed
-* **name** value of the label associated with input
+* **name** value of the label associated with input. Any part of the name in brackets `[]` will not be shown in the label.
 * **value** value of changed input
 * **category** the category that the input belonged to
 
