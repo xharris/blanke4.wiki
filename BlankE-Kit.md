@@ -16,7 +16,7 @@ It is being actively developed while I work on any projects involving javascript
 
 # UI things
 ```javascript
-    void showModal(string html_body, Object choices)
+    void blanke.showModal(string html_body, Object choices)
 ```
 **html_body** the message displayed in the body of the modal (Ex. "Do you want to save?")
 
@@ -30,7 +30,7 @@ It is being actively developed while I work on any projects involving javascript
 More choices will be added later.
 
 ```javascript
-    void createForm(string selector, Object input_info, Object input_values, Function onChange)
+    void blanke.createForm(string selector, Object input_info, Object input_values, Function onChange)
 ```
 This creates an input form.
 
