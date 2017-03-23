@@ -42,6 +42,9 @@ MyEntity:include(_Entity)
     -- initial sprite position
     xstart = 0
     ystart = 0
+
+    -- collision detection
+    shapes = {}  		-- hitboxes created using addShape()
 ```
 
 # Methods
