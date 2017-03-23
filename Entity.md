@@ -60,6 +60,8 @@ update, draw - both methods must be called in the state or main game loop
     postUpdate(dt)
     preDraw()
     postDraw()
+
+    onCollision(self_shape, {other_shapes})
 ```
 preUpdate - called before doing calculations with gravity, direction, speed, etc.
 
@@ -70,6 +72,7 @@ preDraw - called before drawing the sprite
 
 postDraw - called after...
 
+onCollision - whenever an entity's **self_shape** collides with another shape. **other_shapes** is the same table returned from `HC.collisions(shape)` in HardonCollider.
 
 ## Sprite
 ```lua
@@ -93,8 +96,36 @@ The above code adds an animation named **"walk"** using a sprite added to the li
 ## Movement
 ```lua
     Number distance(other)
+    Number distance_point(x, y)
     void move_towards_point(x, y, speed)
 ```
 distance(other) - returns the distance between self and **other (Entity)** by their x/y values
 
+distance(x, y) - same except uses a given **x/y** rather than another Entity
+
 move_towards_point(x, y, speed) - sets the **speed** and direction of self so that it is traveling towards **(x, y)**. **NOTE**: This method does not reset _self.speed_ and _self.direction_ to its original values.
+
+## Collision detection
+```lua
+    void addShape(name, shape, {args}, tag)
+    void setMainShape(name)
+    void removeShape(name)
+```
+addShape(name, shape, {args}, tag) - adds a **shape** to the entity's **self.shapes[name]** and gives it the optional **tag**. **tag** is helpful for checking the tag of a shape in `entity:onCollision()` when iterating through `other_shapes`.
+
+Usable shapes and their args:
+* rectangle {x, y, width, height}
+* circle {x, y, radius}
+* polygon {x1, y1, x2, y2, x3, y3, ...}
+* point {x, y}
+
+setMainShape(name) - affects the position of the sprite when the collision shape moves. Sprite will be anchored to main shape.
+
+removeShape(name) - removes a shape from the entity...
+
+## Debug
+```javascript
+    void debugSprite()
+    void debugCollision()
+```
+Can be placed in draw methods to draw the entity's debug boxes and whatever. More documentation to come.
