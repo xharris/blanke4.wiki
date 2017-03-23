@@ -3,12 +3,13 @@ Welcome to the blanke4 wiki! This is a work in progress.
 # Table of Contents
 + Library objects
     + [Entity](https://github.com/xharris/blanke4/wiki/Entity)
++ IDE
+    + [LESS classes](https://github.com/xharris/blanke4/wiki/IDE-api#less)
+    + [Javascript API](https://github.com/xharris/blanke4/wiki/IDE-api#javascript-api)
 + Engine
     + Love2D
         + [Included Libraries](https://github.com/xharris/blanke4/wiki/Love2D#included-libraries)
         + [Accessing Assets](https://github.com/xharris/blanke4/wiki/Love2D#assets)
         + Code Examples
             + [Platformer](https://github.com/xharris/blanke4/wiki/Love2D#platformer)
-+ IDE
-    + [LESS classes](https://github.com/xharris/blanke4/wiki/IDE-api#less)
-    + [Javascript API](https://github.com/xharris/blanke4/wiki/IDE-api#javascript-api)
++ Module - things that can be added to the library
