@@ -6,6 +6,7 @@ Welcome to the blanke4 wiki! This is a work in progress.
 + IDE
     + [LESS classes](https://github.com/xharris/blanke4/wiki/IDE-api#less)
     + [Javascript API](https://github.com/xharris/blanke4/wiki/IDE-api#javascript-api)
+    + [BlankE Kit]()
 + Engine
     + Love2D
         + [Included Libraries](https://github.com/xharris/blanke4/wiki/Love2D#included-libraries)
