@@ -25,6 +25,7 @@ MyEntity:include(_Entity)
     sprite_yshear = 0
     sprite_color = {['r']=255,['g']=255,['b']=255}
     sprite_alpha = 255
+    sprite_speed = 1            -- multiplies the speed of the current animation (0.5 = half speed, 2.0 = twice as fast)
     
     -- movement variables
     direction = 0
