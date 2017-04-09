@@ -52,6 +52,7 @@ function player:init(x, y)
     
     self.onCollision["jump_box"] = function(other, sep_vector)
        	if other.tag == "ground" and sep_vector.y < 0 then
+                -- floor collision
            	self.can_jump = true 
 		self:collisionStopY()
         end 
