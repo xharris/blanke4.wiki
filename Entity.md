@@ -64,8 +64,6 @@ update, draw - both methods must be called in the state or main game loop
     postUpdate(dt)
     preDraw()
     postDraw()
-
-    onCollision(self_shape, {other_shapes})
 ```
 preUpdate - called before doing calculations with gravity, direction, speed, etc.
 
@@ -75,8 +73,6 @@ postUpdate - called after...
 preDraw - called before drawing the sprite
 
 postDraw - called after...
-
-onCollision - whenever an entity's **self_shape** collides with another shape. **other_shapes** is the same table returned from `HC.collisions(shape)` in HardonCollider.
 
 ## Sprite
 ```lua
@@ -126,6 +122,20 @@ Usable shapes and their args:
 setMainShape(name) - affects the position of the sprite when the collision shape moves. Sprite will be anchored to main shape.
 
 removeShape(name) - removes a shape from the entity...
+
+```lua
+self.onCollision["entity_shape"] = function(other, sep_vector)
+    ...
+end
+```
+A collision event is called whenever an Entity shape collides with something. **other** is the shape this hitbox is colliding with. It contains a variable **other.tag** that can be used to check the type of object that is colliding. **sep_vector** is the separating vector in the collision. It points in the opposite direction of the collision.
+
+```lua
+self:collisionStop()  -- stops the entity from moving 
+self:collisionStopX() -- stops the entity from moving horizontally
+self:collisionStopY() -- stops the entity from moving vertically
+```
+These methods can be called within **self.onCollision** to affect how the entity reacts to collisions.
 
 ## Debug
 ```javascript
