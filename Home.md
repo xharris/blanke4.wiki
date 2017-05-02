@@ -1,8 +1,6 @@
 Welcome to the blanke4 wiki! This is a work in progress.
 
 # Table of Contents
-+ Library objects
-    + 
 + IDE
     + [LESS classes](https://github.com/xharris/blanke4/wiki/IDE-api#less)
     + [Javascript API](https://github.com/xharris/blanke4/wiki/IDE-api#javascript-api)
