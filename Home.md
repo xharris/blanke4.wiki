@@ -10,7 +10,7 @@ Welcome to the blanke4 wiki! This is a work in progress.
         + [Included Libraries](https://github.com/xharris/blanke4/wiki/Love2D#included-libraries)
         + [Accessing Assets](https://github.com/xharris/blanke4/wiki/Love2D#assets)
             + [Loading Tiled maps](https://github.com/xharris/blanke4/wiki/Love2D#loading-tiled-maps)
-        + [Library]
+        + Library
             + [Entity](https://github.com/xharris/blanke4/wiki/Entity)
         + Code Examples
             + [Platformer](https://github.com/xharris/blanke4/wiki/Love2D#platformer)
