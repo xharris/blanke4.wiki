@@ -2,7 +2,7 @@ Welcome to the blanke4 wiki! This is a work in progress.
 
 # Table of Contents
 + Library objects
-    + [Entity](https://github.com/xharris/blanke4/wiki/Entity)
+    + 
 + IDE
     + [LESS classes](https://github.com/xharris/blanke4/wiki/IDE-api#less)
     + [Javascript API](https://github.com/xharris/blanke4/wiki/IDE-api#javascript-api)
@@ -12,6 +12,8 @@ Welcome to the blanke4 wiki! This is a work in progress.
         + [Included Libraries](https://github.com/xharris/blanke4/wiki/Love2D#included-libraries)
         + [Accessing Assets](https://github.com/xharris/blanke4/wiki/Love2D#assets)
             + [Loading Tiled maps](https://github.com/xharris/blanke4/wiki/Love2D#loading-tiled-maps)
+        + [Library]
+            + [Entity](https://github.com/xharris/blanke4/wiki/Entity)
         + Code Examples
             + [Platformer](https://github.com/xharris/blanke4/wiki/Love2D#platformer)
 + Module
