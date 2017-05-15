@@ -2,6 +2,12 @@ Table of Contents
 + [Included Libraries](https://github.com/xharris/blanke4/wiki/Scripting#included-libraries)
 + [Loading Tiled maps](https://github.com/xharris/blanke4/wiki/Scripting#loading-tiled-maps)
 + [BlankE library](https://github.com/xharris/blanke4/wiki/Scripting#blanke-library)
+    + [Globals](https://github.com/xharris/blanke4/wiki/Scripting#globals) - global variables/functions
+    + [Util](https://github.com/xharris/blanke4/wiki/Scripting#util) - math stuff, helper functions
+    + [Map](https://github.com/xharris/blanke4/wiki/Scripting#map) - Tiled map loading
+    + [Entity](https://github.com/xharris/blanke4/wiki/Scripting#entity) - library object
+    + [View](https://github.com/xharris/blanke4/wiki/Scripting#view) - aka Camera
+    + [Effect](https://github.com/xharris/blanke4/wiki/Scripting#effect) - shader effects
 
 ## Included Libraries
 Several libraries are included in the main.lua of every project to aid development. 
@@ -9,8 +15,6 @@ Several libraries are included in the main.lua of every project to aid developme
 + [anim8](https://love2d.org/wiki/anim8) - Animation Library for LÖVE.
 + [HC](https://love2d.org/wiki/HC) - a pure Lua library to simplify collision detection.
 + [BlankE]() - Extra set of files I created to aid in game dev.
-
-## Loading Tiled maps
 
 ## BlankE library
 
