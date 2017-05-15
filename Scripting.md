@@ -39,6 +39,9 @@ ifndef(var, default) - checks if **var** is defined. If not, this returns **defa
 
 sinusoidal(min, max, speed, start_offset) - usually used for creating smooth back and forth movement. This is a function that returns a value between **min** and **max**. The value moves between min and max at **speed**. **start_offset** is a percentage.
 
+Example GIF for ```sinusoidal(50, 200, 0.8)```
+![](https://github.com/xharris/blanke4/blob/master/wiki/sinusoidal.gif)
+
 ### Map
 It's best to put the exported tilemap under the assets folder and only use resources that are also under the assets folder.
 
