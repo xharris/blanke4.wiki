@@ -1,3 +1,12 @@
+Table of Contents
++ [Included Libraries](https://github.com/xharris/blanke4/wiki/Scripting#)
+
+## Included Libraries
+Several libraries are included in the main.lua of every project to aid development. 
++ [HUMP](https://love2d.org/wiki/HUMP) - Gamedev-Powertools: Gamestates, timed function calls, tweening, vectors, object orientation, cameras and signals.
++ [anim8](https://love2d.org/wiki/anim8) - Animation Library for LÖVE.
++ [HC](https://love2d.org/wiki/HC) - a pure Lua library to simplify collision detection.
+
 ## Loading Tiled maps
 It's best to put the exported tilemap under the assets folder and only use resources that are also under the assets folder.
 
