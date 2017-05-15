@@ -11,6 +11,29 @@ Several libraries are included in the main.lua of every project to aid developme
 + [BlankE]() - Extra set of files I created to aid in game dev.
 
 ## Loading Tiled maps
+
+## BlankE library
+
+### Globals
+```lua
+mouse_x, mouse_y -- mouse position in window
+game_width, game_height
+game_time -- milliseconds since game loaded
+```
+
+### Util
+```lua
+table hex2rgb(string hex) -- converts hex ('#ffffff'/'#fff') to rgb ({255,255,255})
+number lerp(a, b, amt, t) -- returns a number that is a percent (amt) between values a and b
+? ifndef(var, default)
+number random_range(n1, n2) -- returns a random integer between n1 and n2 (inclusive)
+number sinusoidal(min, max, speed, start_offset)
+```
+ifndef(var, default) - checks if **var** is defined. If not, this returns **default**. If it is defined, it returns **var**.
+
+sinusoidal(min, max, speed, start_offset) - usually used for creating smooth back and forth movement. This is a function that returns a value between **min** and **max**. The value moves between min and max at **speed**. **start_offset** is a percentage.
+
+### Map
 It's best to put the exported tilemap under the assets folder and only use resources that are also under the assets folder.
 
 Layers - The name of the layer determines what it loads. The following layer names are usable:
@@ -31,15 +54,37 @@ player_data = map_lvl1:getEntity("player") -- retrieves data for an entity with 
 map_lvl1:debugCollision() -- draws collision boxes for map
 ```
 
-## BlankE library
-### Util
-```lua
-table hex2rgb(string hex) -- converts hex ('#ffffff'/'#fff') to rgb ({255,255,255})
-number lerp(a, b, amt, t) -- returns a number that is a percent (amt) between values a and b
-? ifndef(var, default)
-number random_range(n1, n2) -- returns a random integer between n1 and n2 (inclusive)
-number sinusoidal(min, max, speed, start_offset)
-```
-ifndef(var, default) - checks if **var** is defined. If not, this returns **default**. If it is defined, it returns **var**.
+### [Entity](https://github.com/xharris/blanke4/wiki/Entity)
 
-sinusoidal(min, max, speed, start_offset) - usually used for creating smooth back and forth movement. This is a function that returns a value between **min** and **max**. The value moves between min and max at **speed**. **start_offset** is a percentage.
+### View (aka Camera)
+Making a view to follow an Entity
+```lua
+local player
+local view1
+
+function load()
+    player = Player()
+    view1 = View()
+
+    view1:moveTo(player) -- immediately puts the camera on the player
+    view1:follow(player) -- only needs to be called once. This view will follow this entity until set otherwise.
+end
+
+function draw()
+    view1:attach() 
+    player:draw()
+    -- call other draw methods like map:draw(), etc...
+    view1:detach()
+end
+```
+
+Functions
+```lua
+moveTo(Entity) -- snaps the camera to an entity immediately
+moveToPosition(x, y)-- snaps
+
+snapTo(Entity)
+snapToPosition(x, y)
+
+follow(Entity)
+```
