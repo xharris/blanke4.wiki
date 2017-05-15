@@ -107,3 +107,61 @@ Things to call outside:
 + Health
 + Menus
 + UI Stuff...
+
+### Effect
+Cool built in shader effects. Example:
+```lua
+local player
+local myEffect
+
+function load()
+    player = Player()
+    myEffect = Effect('grayscale')
+    myEffect.factor = 0.5
+end
+
+function draw()
+    myEffect:draw()
+    player:draw()
+    myEffect:clear()
+
+    -- or --
+
+    myEffect:draw(function()
+        player:draw()
+    end)
+end
+```
+
+**Effect** - an effect that can be drawn
+```lua
+Effect(name)
+draw(draw_function) - draw_function can be a function passed in for drawing things and not having to worry about calling clear()
+send(name, value) - send a parameter to shader
+clear() - clears ALL shaders
+```
+
+**EffectManager** - used to add new effects. Has one method, new().
+```lua
+EffectManager.new{
+	name = 'grayscale',
+	params = {['factor']=1},
+	code = [[
+        extern number factor;
+        
+        vec4 effect( vec4 color, Image texture, vec2 texture_coords, vec2 screen_coords ){
+            vec4 pixel = Texel(texture, texture_coords );
+            
+            number average = (pixel.r + pixel.b + pixel.g)/3.0;
+            
+            pixel.r = pixel.r + (average-pixel.r) * factor;
+            pixel.g = pixel.g + (average-pixel.g) * factor;
+            pixel.b = pixel.b + (average-pixel.b) * factor;
+            
+            return pixel;
+        }
+	]]
+}
+```
+new(...) - adds an effect to the effects library with the given **name**. Then it can be accessed using *Effect("name")*.
+**params** can contain any value and are sent to the shader on draw. There is a fourth parameter not listed above. The fourth parameter can be a function that overrides the built-in *Effect:draw(func)*.
