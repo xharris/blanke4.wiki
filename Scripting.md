@@ -1,11 +1,14 @@
 Table of Contents
-+ [Included Libraries](https://github.com/xharris/blanke4/wiki/Scripting#)
++ [Included Libraries](https://github.com/xharris/blanke4/wiki/Scripting#included-libraries)
++ [Loading Tiled maps](https://github.com/xharris/blanke4/wiki/Scripting#loading-tiled-maps)
++ [BlankE library](https://github.com/xharris/blanke4/wiki/Scripting#blanke-library)
 
 ## Included Libraries
 Several libraries are included in the main.lua of every project to aid development. 
 + [HUMP](https://love2d.org/wiki/HUMP) - Gamedev-Powertools: Gamestates, timed function calls, tweening, vectors, object orientation, cameras and signals.
 + [anim8](https://love2d.org/wiki/anim8) - Animation Library for LÖVE.
 + [HC](https://love2d.org/wiki/HC) - a pure Lua library to simplify collision detection.
++ [BlankE]() - Extra set of files I created to aid in game dev.
 
 ## Loading Tiled maps
 It's best to put the exported tilemap under the assets folder and only use resources that are also under the assets folder.
@@ -27,3 +30,16 @@ player_data = map_lvl1:getEntity("player") -- retrieves data for an entity with 
 
 map_lvl1:debugCollision() -- draws collision boxes for map
 ```
+
+## BlankE library
+### Util
+```lua
+table hex2rgb(string hex) -- converts hex ('#ffffff'/'#fff') to rgb ({255,255,255})
+number lerp(a, b, amt, t) -- returns a number that is a percent (amt) between values a and b
+? ifndef(var, default)
+number random_range(n1, n2) -- returns a random integer between n1 and n2 (inclusive)
+number sinusoidal(min, max, speed, start_offset)
+```
+ifndef(var, default) - checks if **var** is defined. If not, this returns **default**. If it is defined, it returns **var**.
+
+sinusoidal(min, max, speed, start_offset) - usually used for creating smooth back and forth movement. This is a function that returns a value between **min** and **max**. The value moves between min and max at **speed**. **start_offset** is a percentage.
