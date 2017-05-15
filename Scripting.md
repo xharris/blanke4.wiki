@@ -1,6 +1,5 @@
 Table of Contents
 + [Included Libraries](https://github.com/xharris/blanke4/wiki/Scripting#included-libraries)
-+ [Loading Tiled maps](https://github.com/xharris/blanke4/wiki/Scripting#loading-tiled-maps)
 + [BlankE library](https://github.com/xharris/blanke4/wiki/Scripting#blanke-library)
     + [Globals](https://github.com/xharris/blanke4/wiki/Scripting#globals) - global variables/functions
     + [Util](https://github.com/xharris/blanke4/wiki/Scripting#util) - math stuff, helper functions
@@ -10,11 +9,14 @@ Table of Contents
     + [Effect](https://github.com/xharris/blanke4/wiki/Scripting#effect) - shader effects
 
 ## Included Libraries
-Several libraries are included in the main.lua of every project to aid development. 
+Several libraries are included in the main.lua of every project to aid development. Some libraries can be turned off through IDE settings (they won't be packaged with game).
 + [HUMP](https://love2d.org/wiki/HUMP) - Gamedev-Powertools: Gamestates, timed function calls, tweening, vectors, object orientation, cameras and signals.
 + [anim8](https://love2d.org/wiki/anim8) - Animation Library for LÖVE.
 + [HC](https://love2d.org/wiki/HC) - a pure Lua library to simplify collision detection.
-+ [BlankE]() - Extra set of files I created to aid in game dev.
++ [printr](https://github.com/robmiracle/print_r) - Lua based table printing funciton similar to the PHP print_r function
++ [luasocket] - adds http.get(url) to luasocket and includes json library. use json.decode() to decode json results.
++ [enet] - multiplayer library that will also include helper libraries soon (WIP).
++ BlankE - Extra set of files I created to aid in game dev. documented below.
 
 ## BlankE library
 
