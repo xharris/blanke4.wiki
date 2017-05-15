@@ -54,7 +54,7 @@ player_data = map_lvl1:getEntity("player") -- retrieves data for an entity with 
 map_lvl1:debugCollision() -- draws collision boxes for map
 ```
 
-### [Entity](https://github.com/xharris/blanke4/wiki/Entity)
+### [Entity](https://github.com/xharris/blanke4/wiki/Entity) - documented elsewhere
 
 ### View (aka Camera)
 Making a view to follow an Entity
@@ -80,11 +80,30 @@ end
 
 Functions
 ```lua
-moveTo(Entity) -- snaps the camera to an entity immediately
-moveToPosition(x, y)-- snaps
+moveTo(Entity) -- moves camera to Entity. Affected by 'motion_type' and 'speed'
+moveToPosition(x, y) 
 
-snapTo(Entity)
+snapTo(Entity) -- snaps camera immediately to Entity
 snapToPosition(x, y)
 
-follow(Entity)
+follow(Entity) -- 
+
+rotateTo(angle) -- rotate camera to angle in DEGREES
+zoom(scale) -- zoom camera by percentage (2 = zoom in twice as much, 0.5 = zoom half way out)
+
+attach()
+detach()
 ```
+
+attach()/detach() - call these two functions in a draw method. Things drawn between these methods are affected by the camera's position. Things drawn outside the methods are static.
+
+Things to call between:
++ Entity being followed by camera.
++ The map
++ Other entities such as enemies, coins, poop...
+
+Things to call outside:
++ Score
++ Health
++ Menus
++ UI Stuff...
