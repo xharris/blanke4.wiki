@@ -14,8 +14,8 @@ Several libraries are included in the main.lua of every project to aid developme
 + [anim8](https://love2d.org/wiki/anim8) - Animation Library for LÖVE.
 + [HC](https://love2d.org/wiki/HC) - a pure Lua library to simplify collision detection.
 + [printr](https://github.com/robmiracle/print_r) - Lua based table printing funciton similar to the PHP print_r function
-+ [luasocket] - adds http.get(url) to luasocket and includes json library. use json.decode() to decode json results.
-+ [enet] - multiplayer library that will also include helper libraries soon (WIP).
++ [luasocket](http://w3.impa.br/~diego/software/luasocket/) - adds http.get(url) to luasocket and includes json library. use json.decode() to decode json results.
++ [enet](https://love2d.org/wiki/lua-enet) - multiplayer library that will also include helper libraries soon (WIP).
 + BlankE - Extra set of files I created to aid in game dev. documented below.
 
 ## BlankE library
