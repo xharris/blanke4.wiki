@@ -88,6 +88,27 @@ function draw()
 end
 ```
 
+Properties
+```lua
+Entity follow_entity -- Entity set using follow()
+number follow_x, follow_y
+
+string motion_type -- none, linear, damped
+number speed
+number max_distance
+
+number angle -- degrees
+number rot_speed -- rotation speed
+string rot_type -- none, linear, damped
+
+number scale -- zoom percentage (in = 2, normal = 1, out = 0.5)
+number zoom_speed 
+string zoom_type -- none, linear, damped
+
+number port_x, port_y
+number port_width, port_height
+```
+
 Functions
 ```lua
 moveTo(Entity) -- moves camera to Entity. Affected by 'motion_type' and 'speed'
