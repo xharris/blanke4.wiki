@@ -4,8 +4,8 @@ Table of Contents
     + [Globals](https://github.com/xharris/blanke4/wiki/Scripting#globals) - global variables/functions
     + [Util](https://github.com/xharris/blanke4/wiki/Scripting#util) - math stuff, helper functions
     + [Map](https://github.com/xharris/blanke4/wiki/Scripting#map) - Tiled map loading
-    + [Entity](https://github.com/xharris/blanke4/wiki/Scripting#entity) - library object
-    + [View](https://github.com/xharris/blanke4/wiki/Scripting#view) - aka Camera
+    + [Entity](https://github.com/xharris/blanke4/wiki/Scripting#entity---documented-elsewhere) - library object
+    + [View](https://github.com/xharris/blanke4/wiki/Scripting#view-aka-camera) - aka Camera
     + [Effect](https://github.com/xharris/blanke4/wiki/Scripting#effect) - shader effects
 
 ## Included Libraries
