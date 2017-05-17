@@ -64,6 +64,11 @@ player_data = map_lvl1:getEntity("player") -- retrieves data for an entity with 
 map_lvl1:debugCollision() -- draws collision boxes for map
 ```
 
+other function(s)
+```lua
+removeTile(x, y, tileset_name, [layer_name]) -- tileset_name is the image used for the tileset. If layer_name is not supplied, removes from all layers
+```
+
 ### [Entity](https://github.com/xharris/blanke4/wiki/Entity) - documented elsewhere
 
 ### View (aka Camera)
@@ -105,6 +110,11 @@ number scale -- zoom percentage (in = 2, normal = 1, out = 0.5)
 number zoom_speed 
 string zoom_type -- none, linear, damped
 
+number shake_x, shake_y -- change these using shake() method
+number shake_intensity -- speed/intensity of shaking
+number shake_falloff -- how long it takes for shaking to stop (higher values are QUICKER)
+string shake_type -- smooth, rigid
+
 number port_x, port_y
 number port_width, port_height
 ```
@@ -121,6 +131,9 @@ follow(Entity) --
 
 rotateTo(angle) -- rotate camera to angle in DEGREES
 zoom(scale) -- zoom camera by percentage (2 = zoom in twice as much, 0.5 = zoom half way out)
+shake(x, y) -- shake the camera. Calling shake(amt) will set x and y to same value.
+
+mousePosition() -- returns global x/y of mouse (not relative to the camera)
 
 attach()
 detach()
