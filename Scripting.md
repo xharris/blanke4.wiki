@@ -7,6 +7,10 @@ Table of Contents
     + [Entity](https://github.com/xharris/blanke4/wiki/Scripting#entity---documented-elsewhere) - library object
     + [View](https://github.com/xharris/blanke4/wiki/Scripting#view-aka-camera) - aka Camera
     + [Effect](https://github.com/xharris/blanke4/wiki/Scripting#effect) - shader effects
+    + [Debug](https://github.com/xharris/blanke4/wiki/Scripting#debug) - in-game console printing
+    + [Dialog](https://github.com/xharris/blanke4/wiki/Scripting#dialog) - display text on the screen for a little while
+    + [Net]() - simple networking
+    + [Save]() - saving/loading game data on the fly
 
 ## Included Libraries
 Several libraries are included in the main.lua of every project to aid development. Some libraries can be turned off through IDE settings (they won't be packaged with game).
@@ -209,3 +213,54 @@ EffectManager.new{
 ```
 new(...) - adds an effect to the effects library with the given **name**. Then it can be accessed using *Effect("name")*.
 **params** can contain any value and are sent to the shader on draw. There is a fourth parameter not listed above. The fourth parameter can be a function that overrides the built-in *Effect:draw(func)*.
+
+### Debug
+Print red text in the top-right corner of the screen. Somewhat useful if you don't want the extra console window, but still want to check some variable values.
+
+```lua
+Debug.log(String text) -- prints to the console
+```
+More to come later for this one.
+
+### Dialog
+Print text to the screen like dialog in an rpg. At the moment there is only one effect available.
+Example:
+```lua
+local new_dialog
+
+function load()
+    new_dialog = Dialog(0, 100, game_width) -- creates a Dialog instance at the position (0, 100) that wraps around once the text exceeds game_width
+    new_dialog.type = "typewriter"
+    new_dialog.addText("hello there")
+    new_dialog.addText("are you lost?")
+    new_dialog.playAll()
+end
+
+function draw()
+    -- draw dialog
+    new_dialog:draw()
+
+    -- draw player and stuff
+    ...
+end
+```
+
+Properties
+```lua
+String type = "normal" -- "normal"/"typewriter", effect to use while printing text (only 2 so far)
+Number font_size = 12
+Number text_speed = 20 -- speed for typewriter type
+String align = "left" -- "left"/"center"/"right", horizontal justification
+Number delay = 2000 -- milliseconds before next text is played when using playAll()
+love2d.Font font_obj -- premade love2d Font object. Can be changed if needed.
+```
+
+Methods
+```lua
+void draw() -- won't appear if this is not called
+void setFont(love2d.Font font) -- set font_obj
+void addText(String text) -- adds text line to dialog queue
+void play() -- play the next text in the queue
+void playAll() -- play all text in the queue
+void reset() -- clear texts added
+```
