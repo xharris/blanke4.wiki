@@ -9,8 +9,8 @@ Table of Contents
     + [Effect](https://github.com/xharris/blanke4/wiki/Scripting#effect) - shader effects
     + [Debug](https://github.com/xharris/blanke4/wiki/Scripting#debug) - in-game console printing
     + [Dialog](https://github.com/xharris/blanke4/wiki/Scripting#dialog) - display text on the screen for a little while
-    + [Net]() - simple networking
-    + [Save]() - saving/loading game data on the fly
+    + [Net](https://github.com/xharris/blanke4/wiki/Scripting#net) - simple networking
+    + [Save](https://github.com/xharris/blanke4/wiki/Scripting#save) - saving/loading game data on the fly
 
 ## Included Libraries
 Several libraries are included in the main.lua of every project to aid development. Some libraries can be turned off through IDE settings (they won't be packaged with game).
@@ -217,6 +217,7 @@ new(...) - adds an effect to the effects library with the given **name**. Then i
 ### Debug
 Print red text in the top-right corner of the screen. Somewhat useful if you don't want the extra console window, but still want to check some variable values.
 
+Methods
 ```lua
 Debug.log(String text) -- prints to the console
 ```
@@ -224,6 +225,7 @@ More to come later for this one.
 
 ### Dialog
 Print text to the screen like dialog in an rpg. At the moment there is only one effect available.
+
 Example:
 ```lua
 local new_dialog
@@ -263,4 +265,70 @@ void addText(String text) -- adds text line to dialog queue
 void play() -- play the next text in the queue
 void playAll() -- play all text in the queue
 void reset() -- clear texts added
+```
+
+### Net
+Quick and painless networking for multiplayer games
+
+Example:
++ Run two instances of this example. Press "h" in one, and "j" in the other and see what happens.
+```lua
+function load()
+    Net.onConnect = function(id)
+        Debug.log(id)
+    end
+
+    Net.onDisconnect = function(id)
+        Debug.log(id)
+    end	
+
+    Net.onReceive = function(data)
+        Debug.log(data)
+    end
+end
+
+function keyreleased(key)
+    -- press "h" key to host the server
+    if key == "h" then
+        Net.host()
+    end
+
+    -- press "j" key to join the server
+    if key == "j" then
+       Net.join()
+    end
+end
+```
+
+Properties
+```lua
+number entity_update_rate = 500 
+bool is_init = false
+
+-- networking callbacks
+function onReceive = nil
+function onConnect = nil
+function onDisconnect = nil
+
+String address = "localhost"
+Number port = 12345
+```
+
+Methods
+```lua
+host(port) -- port optional
+join(address, port) -- address, port optional
+```
+
+### Save
+Library to save/load game data. Useful for saving information about game progress or high scores.
+
+Methods
+```lua
+void write(String key, ? value) -- saves any value to the given key
+? read(String key) -- reads the value from the given key
+bool has_key(String key) -- checks if a given key exists in the current file
+
+void open(String filename) -- opens the save file with the given name. Automatically called at the start of any game.
+void save() -- saves the file. This is called AUTOMATICALLY after Save.write()
 ```
