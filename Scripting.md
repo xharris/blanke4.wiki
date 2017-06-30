@@ -11,6 +11,11 @@ Table of Contents
     + [Dialog](https://github.com/xharris/blanke4/wiki/Scripting#dialog) - display text on the screen for a little while
     + [Net](https://github.com/xharris/blanke4/wiki/Scripting#net) - simple networking
     + [Save](https://github.com/xharris/blanke4/wiki/Scripting#save) - saving/loading game data on the fly
+    + Hitbox - collision handling
+    + Image
+    + Scene - built-in scene editor
+    + Tween - transitions for variables and what-not
+    + Input - input handling. One object to group multiple inputs.
 
 ## Included Libraries
 Several libraries are included in the main.lua of every project to aid development. Some libraries can be turned off through IDE settings (they won't be packaged with game).
