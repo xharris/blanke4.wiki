@@ -1,7 +1,7 @@
 Welcome to the blanke4 wiki! This is a work in progress.
 
 # Table of Contents
-+ IDE
++ IDE (electron branch only)
     + [LESS classes](https://github.com/xharris/blanke4/wiki/IDE-api#less)
     + [Javascript API](https://github.com/xharris/blanke4/wiki/IDE-api#javascript-api)
     + [BlankE Kit](https://github.com/xharris/blanke-kit/wiki)
